@@ -165,6 +165,24 @@ cd Project.OSL
 
 ## CMake Build Instructions
 
+Portable presets are defined in [CMakePresets.json](CMakePresets.json) (`debug`, `release`, and `msvc`):
+
+```powershell
+# Using presets (with Ninja/MinGW on PATH)
+cmake --preset debug
+cmake --build --preset debug
+ctest --preset debug
+
+cmake --preset release
+cmake --build --preset release
+ctest --preset release
+
+# Visual Studio 2022 (MSVC) preset
+cmake --preset msvc
+cmake --build --preset msvc-release
+ctest --preset msvc-release
+```
+
 ### Option A: MinGW-w64 + Ninja (Command Line)
 ```powershell
 # Add your CLion/MinGW toolchain bin directories to PATH
