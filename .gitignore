@@ -1,0 +1,40 @@
+# Build outputs
+build/
+build-*/
+cmake-build-*/
+out/
+Testing/
+
+# IDE & editor files
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+CMakeUserPresets.json
+
+# Compiled artifacts
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.pdb
+*.ilk
+*.exp
+
+# Runtime data & logs (keep .gitkeep)
+data/*.log
+data/*.db
+data/dummy_hb_*.txt
+!data/.gitkeep
+
+# Temporary & OS files
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
